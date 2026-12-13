@@ -39,6 +39,7 @@
 \DeclareCaptionLabelSeparator{dotquad}{.\quad}
 \RequirePackage[explicit,noindentafter]{titlesec}
 \RequirePackage[style]{abstract}
+\RequirePackage{flushend}
 \RequirePackage{fancyhdr}
 \RequirePackage{url}
 \RequirePackage[hidelinks]{hyperref} % Links and citations are black but still clickable.
